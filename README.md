@@ -29,3 +29,4 @@ chmod 600 ~/.ssh/id_ed25519_dineshsde
 
 git config user.name "Dinesh I"
 git config user.email "dinesh3it@gmail.com"# images
+# images
